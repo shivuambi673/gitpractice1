@@ -1,1 +1,2 @@
 Testing pull/push after the visibility change
+added 2nd line to commit and build
